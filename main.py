@@ -4,6 +4,9 @@
 Entry for make.fun bounty u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589
 ("One Line, Real Laughs: Life With AI Assistants"). One short text, no network,
 no input files: the line is baked in, so both grader runs produce byte-identical output.
+
+The joke: the assistant apologises for being long-winded by being long-winded
+about brevity itself — the most recognisable daily AI-assistant moment, in one beat.
 """
 import os
 
